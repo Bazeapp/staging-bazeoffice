@@ -1,0 +1,1 @@
+import{b as r}from"./main-app-BHcv4hwV.js";import{f as t}from"./selezioni-inviate.adapters-DOf1O0aQ.js";import{aM as e}from"./pagamenti.adapters-B7XOI9Gb.js";const a=["payroll","stati-cedolini"],s=e([]);function l(o){return r({queryKey:a,queryFn:async()=>e((await t()).rows),enabled:o,retry:!1}).data??s}export{l as u};
