@@ -1,0 +1,1 @@
+import{c as a,an as o}from"./main-app-JoZs1UNS.js";async function l(r,i,t){if(i.length===0)return{rows:[],total:0,columns:[],groups:[]};const{data:e,error:n}=await a.rpc("indirizzi_by_entity",{p_entita_tabella:r,p_entita_ids:i,p_tipi:t&&t.length>0?t:null});if(n)throw new Error(`indirizzi_by_entity failed: ${n.message}`);return o(e)}export{l as f};
