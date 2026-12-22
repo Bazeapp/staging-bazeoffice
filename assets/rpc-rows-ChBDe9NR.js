@@ -1,1 +1,0 @@
-import{c as n,an as i}from"./main-app-JoZs1UNS.js";function p(r){return Array.isArray(r)?r:[]}async function w(r,o,a){const e=n.rpc(r,o),{data:t,error:s}=a?await e.select(a):await e;if(s)throw new Error(`${r} failed: ${s.message}`);return i(t)}export{p as a,w as r};
