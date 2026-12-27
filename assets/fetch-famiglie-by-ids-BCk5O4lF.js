@@ -1,0 +1,1 @@
+import{d as i,ar as o}from"./main-app-onFvaD6q.js";async function l(r,t){if(r.length===0)return{rows:[],total:0,columns:[],groups:[]};const e=i.rpc("famiglie_by_ids",{p_ids:r}),{data:s,error:a}=await e;if(a)throw new Error(`famiglie_by_ids failed: ${a.message}`);return o(s)}export{l as f};
