@@ -1,0 +1,1 @@
+import{d as a,ar as o}from"./main-app-D9-DSMIy.js";async function l(e,t,r){if(t.length===0)return{rows:[],total:0,columns:[],groups:[]};const{data:n,error:i}=await a.rpc("indirizzi_by_entity",{p_entita_tabella:e,p_entita_ids:t,p_tipi:r&&r.length>0?r:null});if(i)throw new Error(`indirizzi_by_entity failed: ${i.message}`);return o(n)}export{l as f};
